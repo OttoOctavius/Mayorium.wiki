@@ -5,8 +5,12 @@
 ## Backend
 Se creo una app para el servicio rest del mayorista compuesta de:
 
+![Diagrama de Arquitectura](https://github.com/OttoOctavius/Mayorium/blob/master/docs/PoC-DiagramaArq.png)
+
 ### Modelo
  Producto: Poseen los precios del minorista y cliente final junto al stock. Se extendio de la clase Model del framework, dando tambien la funcionalidad de un Repositorio para hacer querys.
+
+![Diagrama de Estado](https://github.com/OttoOctavius/Mayorium/blob/master/docs/PoC-DiagramaEstado.png)
 
 ### View
  Servicios para enumerar los productos y para crearlos. La validacion de los objetos ingresados se delego a ProductoSerializer el cual tambien hace la conversion entre la representación json y el modelo.
@@ -24,3 +28,5 @@ Los componentes principales del frontend son:
 ## Casos de Uso
  1. Usuario ingresa como minorista y ve un listado de productos.
  2. Usuario ingresa como mayorista y puede ingresar productos.
+
+![Casos de Uso](https://github.com/OttoOctavius/Mayorium/blob/master/docs/PoC-CasosdeUso.png)
