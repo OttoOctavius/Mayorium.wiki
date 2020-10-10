@@ -6,7 +6,15 @@ Casos de Uso
 ## Autenticación
 _Anteriores:_
 + Ingresa datos en formulario y crea un perfil.
-+ Se logea con su correo y tiene acceso a sus productos.
++ Se logea con su correo.
+
+## Productos
+_Modificados:_
++ Crear productos => crear productos con variantes y cargar url de su imagen.
+
+_Anteriores:_
++ Tiene acceso a sus productos.
+
 
 ## Pedidos de stock
 + Editar un pedido de stock para cambiar los stocks.
