@@ -9,7 +9,12 @@ Casos de Uso
 # Mayorista
 ## Autenticación
 + Ingresa datos en formulario y crea un perfil.
-+ Se logea con su correo y tiene acceso a sus productos.
++ Se logea con su correo 
+
+## Productos
+_Anteriores:_
++ Tiene acceso a sus productos.
++ Puede crear productos
 
 ## Pedidos de stock
 + Con productos existentes crea un pedido de stock nuevo.
